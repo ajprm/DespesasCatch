@@ -1,17 +1,136 @@
 Data,Categoria,Departamento,Descrição,Valor
-2025-01-03,Alimentação,TI,Café da manhã da equipe,150.00
-2025-01-04,Transporte,Vendas,Viagem para reunião com cliente,420.00
-2025-01-06,Equipamentos,Marketing,Compra de câmera para anúncios,850.00
-2025-01-07,Software,TI,Assinatura mensal GitHub,120.00
-2025-01-08,Treinamento,RH,Curso de liderança para gestores,500.00
-2025-01-10,Publicidade,Marketing,Campanha Instagram,900.00
-2025-01-11,Manutenção,Financeiro,Manutenção impressora,200.00
-2025-01-12,Alimentação,Marketing,Almoço com agência parceira,180.00
-2025-01-13,Software,Financeiro,Licença Excel empresarial,300.00
-2025-01-14,Transporte,TI,Deslocamento para suporte técnico,75.00
-2025-01-16,Treinamento,Vendas,Curso de vendas consultivas,450.00
-2025-01-18,Manutenção,RH,Troca de lâmpadas escritório,90.00
-2025-01-20,Publicidade,Marketing,Impulsionamento YouTube,600.00
-2025-01-21,Equipamentos,TI,Compra de HD externo,250.00
-2025-01-22,Alimentação,Financeiro,Café da manhã contábil,130.00
-2025-01-23,Software,Vendas,CRM mensal,400.00
+2025-01-02,Software,TI,Licenças Microsoft 365,450.00
+2025-01-03,Software,Financeiro,Assinatura mensal GitHub,120.00
+2025-01-06,Alimentação,TI,Café da manhã da equipe,165.00
+2025-01-07,Software,Financeiro,Créditos de nuvem AWS,565.00
+2025-01-07,Alimentação,Vendas,Café da manhã da equipe,210.00
+2025-01-08,Alimentação,Marketing,Café da manhã da equipe,245.00
+2025-01-09,Alimentação,TI,Almoço com cliente,420.00
+2025-01-10,Alimentação,Marketing,Almoço com cliente,185.00
+2025-01-10,Marketing,Vendas,Patrocínio de evento,4600.00
+2025-01-13,Alimentação,Marketing,Coffee break de treinamento,185.00
+2025-01-13,Treinamento,Financeiro,Curso online para a equipe,1065.00
+2025-01-14,Marketing,Marketing,Anúncios em redes sociais,1425.00
+2025-01-14,Software,Financeiro,Assinatura mensal GitHub,120.00
+2025-01-15,Software,Marketing,Licenças Microsoft 365,450.00
+2025-01-15,Transporte,Vendas,Passagem aérea para evento,1700.00
+2025-01-16,Alimentação,RH,Café da manhã da equipe,215.00
+2025-01-17,Marketing,Vendas,Patrocínio de evento,4565.00
+2025-01-20,Transporte,TI,Passagem aérea para evento,1335.00
+2025-01-21,Equipamentos,Marketing,Monitor para home office,1545.00
+2025-01-21,Marketing,Marketing,Impressão de materiais,350.00
+2025-01-22,Software,TI,Assinatura mensal GitHub,120.00
+2025-01-23,Transporte,Financeiro,Viagem para reunião com cliente,470.00
+2025-01-23,Treinamento,TI,Inscrição em conferência,2450.00
+2025-01-24,Software,Financeiro,Ferramenta de design (Figma),220.00
+2025-01-27,Transporte,Financeiro,Uber para visita técnica,30.00
+2025-01-29,Software,Financeiro,Assinatura mensal GitHub,120.00
+2025-01-29,Alimentação,Vendas,Coffee break de treinamento,260.00
+2025-01-30,Transporte,Financeiro,Passagem aérea para evento,2070.00
+2025-01-31,Alimentação,Marketing,Almoço com cliente,545.00
+2025-02-03,Marketing,Vendas,Anúncios em redes sociais,715.00
+2025-02-06,Alimentação,Vendas,Almoço com cliente,575.00
+2025-02-07,Transporte,Financeiro,Viagem para reunião com cliente,850.00
+2025-02-07,Software,Marketing,Ferramenta de design (Figma),220.00
+2025-02-11,Marketing,Marketing,Impressão de materiais,215.00
+2025-02-12,Equipamentos,TI,Compra de notebook,5855.00
+2025-02-13,Alimentação,Marketing,Café da manhã da equipe,235.00
+2025-02-13,Alimentação,RH,Café da manhã da equipe,125.00
+2025-02-14,Software,Marketing,Créditos de nuvem AWS,590.00
+2025-02-18,Software,Marketing,Ferramenta de design (Figma),220.00
+2025-02-19,Alimentação,TI,Coffee break de treinamento,395.00
+2025-02-19,Alimentação,TI,Coffee break de treinamento,215.00
+2025-02-20,Transporte,TI,Viagem para reunião com cliente,495.00
+2025-02-21,Transporte,Financeiro,Passagem aérea para evento,755.00
+2025-03-03,Transporte,Vendas,Uber para visita técnica,110.00
+2025-03-04,Alimentação,RH,Almoço com cliente,280.00
+2025-03-05,Alimentação,TI,Café da manhã da equipe,180.00
+2025-03-06,Alimentação,Vendas,Almoço com cliente,375.00
+2025-03-07,Alimentação,TI,Café da manhã da equipe,90.00
+2025-03-07,Software,Marketing,Licenças Microsoft 365,450.00
+2025-03-10,Alimentação,TI,Coffee break de treinamento,130.00
+2025-03-10,Transporte,TI,Passagem aérea para evento,1505.00
+2025-03-12,Transporte,Financeiro,Uber para visita técnica,65.00
+2025-03-12,Software,TI,Créditos de nuvem AWS,680.00
+2025-03-13,Treinamento,RH,Curso online para a equipe,275.00
+2025-03-13,Transporte,Vendas,Viagem para reunião com cliente,855.00
+2025-03-17,Transporte,Financeiro,Passagem aérea para evento,1725.00
+2025-03-20,Marketing,Marketing,Impressão de materiais,660.00
+2025-03-20,Treinamento,TI,Curso online para a equipe,465.00
+2025-03-21,Alimentação,Marketing,Coffee break de treinamento,180.00
+2025-03-24,Marketing,Marketing,Patrocínio de evento,3210.00
+2025-03-24,Alimentação,TI,Almoço com cliente,525.00
+2025-03-25,Software,TI,Ferramenta de design (Figma),220.00
+2025-03-26,Software,TI,Assinatura mensal GitHub,120.00
+2025-03-26,Alimentação,TI,Coffee break de treinamento,375.00
+2025-03-28,Transporte,Vendas,Viagem para reunião com cliente,415.00
+2025-04-01,Software,Financeiro,Ferramenta de design (Figma),220.00
+2025-04-03,Software,TI,Licenças Microsoft 365,450.00
+2025-04-03,Treinamento,TI,Curso online para a equipe,1080.00
+2025-04-04,Marketing,Marketing,Impressão de materiais,590.00
+2025-04-07,Alimentação,Vendas,Café da manhã da equipe,225.00
+2025-04-07,Alimentação,Vendas,Almoço com cliente,305.00
+2025-04-08,Alimentação,TI,Almoço com cliente,275.00
+2025-04-08,Treinamento,Financeiro,Inscrição em conferência,1395.00
+2025-04-09,Transporte,TI,Viagem para reunião com cliente,280.00
+2025-04-09,Alimentação,RH,Almoço com cliente,165.00
+2025-04-10,Transporte,Financeiro,Passagem aérea para evento,785.00
+2025-04-11,Software,Financeiro,Assinatura mensal GitHub,120.00
+2025-04-15,Treinamento,TI,Curso online para a equipe,565.00
+2025-04-15,Treinamento,TI,Inscrição em conferência,1860.00
+2025-04-16,Transporte,TI,Passagem aérea para evento,1255.00
+2025-04-17,Alimentação,RH,Almoço com cliente,450.00
+2025-04-17,Software,Financeiro,Licenças Microsoft 365,450.00
+2025-04-18,Transporte,Vendas,Viagem para reunião com cliente,415.00
+2025-04-21,Equipamentos,Marketing,Monitor para home office,1265.00
+2025-04-21,Software,Financeiro,Créditos de nuvem AWS,1250.00
+2025-04-22,Alimentação,Marketing,Coffee break de treinamento,295.00
+2025-04-23,Software,TI,Licenças Microsoft 365,450.00
+2025-04-24,Alimentação,TI,Almoço com cliente,425.00
+2025-04-25,Equipamentos,Marketing,Compra de câmera para anúncios,2000.00
+2025-04-25,Transporte,Vendas,Viagem para reunião com cliente,660.00
+2025-05-02,Transporte,Vendas,Viagem para reunião com cliente,590.00
+2025-05-02,Transporte,Financeiro,Uber para visita técnica,90.00
+2025-05-05,Equipamentos,Marketing,Compra de câmera para anúncios,2320.00
+2025-05-07,Software,TI,Créditos de nuvem AWS,840.00
+2025-05-09,Transporte,Vendas,Viagem para reunião com cliente,390.00
+2025-05-09,Software,Marketing,Licenças Microsoft 365,450.00
+2025-05-12,Alimentação,Vendas,Café da manhã da equipe,120.00
+2025-05-12,Software,Marketing,Assinatura mensal GitHub,120.00
+2025-05-13,Transporte,TI,Viagem para reunião com cliente,345.00
+2025-05-13,Transporte,Vendas,Passagem aérea para evento,2115.00
+2025-05-16,Treinamento,Financeiro,Inscrição em conferência,2080.00
+2025-05-19,Transporte,TI,Passagem aérea para evento,2035.00
+2025-05-19,Alimentação,RH,Almoço com cliente,370.00
+2025-05-20,Marketing,Vendas,Patrocínio de evento,2080.00
+2025-05-20,Marketing,Vendas,Patrocínio de evento,3370.00
+2025-05-21,Alimentação,RH,Coffee break de treinamento,240.00
+2025-05-21,Alimentação,Vendas,Almoço com cliente,320.00
+2025-05-22,Software,Marketing,Créditos de nuvem AWS,635.00
+2025-05-23,Transporte,TI,Passagem aérea para evento,1465.00
+2025-05-26,Marketing,Marketing,Patrocínio de evento,1640.00
+2025-05-28,Equipamentos,TI,Compra de notebook,4005.00
+2025-05-29,Transporte,Vendas,Uber para visita técnica,100.00
+2025-05-30,Software,Marketing,Licenças Microsoft 365,450.00
+2025-05-30,Alimentação,RH,Café da manhã da equipe,240.00
+2025-06-02,Alimentação,Vendas,Coffee break de treinamento,315.00
+2025-06-02,Alimentação,TI,Almoço com cliente,535.00
+2025-06-04,Transporte,Vendas,Uber para visita técnica,90.00
+2025-06-05,Alimentação,TI,Almoço com cliente,520.00
+2025-06-06,Software,Marketing,Créditos de nuvem AWS,1150.00
+2025-06-09,Treinamento,Financeiro,Inscrição em conferência,1845.00
+2025-06-09,Transporte,TI,Passagem aérea para evento,1550.00
+2025-06-12,Alimentação,RH,Almoço com cliente,405.00
+2025-06-13,Marketing,Vendas,Anúncios em redes sociais,1720.00
+2025-06-17,Software,Financeiro,Ferramenta de design (Figma),220.00
+2025-06-17,Alimentação,RH,Café da manhã da equipe,95.00
+2025-06-18,Software,TI,Créditos de nuvem AWS,840.00
+2025-06-19,Transporte,Financeiro,Viagem para reunião com cliente,415.00
+2025-06-20,Transporte,Financeiro,Uber para visita técnica,120.00
+2025-06-20,Transporte,TI,Passagem aérea para evento,1325.00
+2025-06-23,Software,TI,Ferramenta de design (Figma),220.00
+2025-06-24,Alimentação,Marketing,Café da manhã da equipe,205.00
+2025-06-24,Software,TI,Ferramenta de design (Figma),220.00
+2025-06-26,Alimentação,Vendas,Café da manhã da equipe,200.00
+2025-06-27,Equipamentos,Marketing,Compra de câmera para anúncios,2410.00
+2025-06-30,Equipamentos,Marketing,Monitor para home office,1280.00
